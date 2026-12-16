@@ -11,7 +11,8 @@ gojo-website/
 ├── js/main.js          ← mobile menu, contact form, footer year
 └── images/
     ├── logo.svg            ← Gojo Technology logo (the gojo house, in site colors); also the tab icon
-    └── gojosuite-logo.svg  ← GojoSuite product logo (same as in the app)
+    ├── gojosuite-logo.svg  ← GojoSuite product logo (same as in the app)
+    └── gojosuite-dashboard.jpg ← real dashboard screenshot (demo organization only)
 ```
 
 ## Open it in Visual Studio Code
@@ -23,7 +24,7 @@ gojo-website/
 ## First things to change
 
 - [x] **Logo:** done (`images/logo.svg`). To use another logo, replace that file or change the two `logo.svg` links in `index.html`.
-- [ ] **Screenshot (optional):** the GojoSuite section shows a drawn dashboard with sample numbers. To show a real screenshot, save it as `images/gojosuite-dashboard.png` and follow the note above `<div class="mock"` in `index.html`.
+- [x] **Screenshot:** `images/gojosuite-dashboard.jpg`, taken from the Test Demo Org. Use only demo data, never a client's.
 - [ ] **Email:** in `js/main.js`, set `COMPANY_EMAIL`. In `index.html`, replace `[OFFICE LOCATION]`.
 - [ ] **Brand colors:** in `css/style.css`, edit `--ink`, `--teal` and `--accent` at the top.
 
