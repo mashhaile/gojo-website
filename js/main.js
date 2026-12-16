@@ -4,7 +4,7 @@
 
 // 1) Put your real email here. The contact form opens the visitor's
 //    email app with their message, addressed to this email.
-const COMPANY_EMAIL = 'info@example.com'; // TODO: change to your real email
+const COMPANY_EMAIL = 'haileeda1@gmail.com';
 
 // Show the email on the page
 const emailLink = document.getElementById('contact-email');
