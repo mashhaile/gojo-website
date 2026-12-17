@@ -34,10 +34,12 @@ links.querySelectorAll('a').forEach((a) =>
 document.getElementById('contact-form').addEventListener('submit', (e) => {
   e.preventDefault();
   const f = e.target;
-  const subject = 'Website inquiry from ' + f.name.value;
+  const am = document.documentElement.lang === 'am';
+  const subject = (am ? 'ከድረ-ገጹ የመጣ ጥያቄ፦ ' : 'Website inquiry from ') + f.name.value;
   const body = `Name: ${f.name.value}\nContact: ${f.reply.value}\n\n${f.message.value}`;
   window.location.href =
     `mailto:${COMPANY_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-  document.getElementById('form-note').textContent =
-    'Your email app should open with your message. You can also call us at +251 913 306 128.';
+  document.getElementById('form-note').textContent = am
+    ? 'የኢሜይል መተግበሪያዎ መልዕክትዎን ይዞ ይከፈታል። እንዲሁም በ+251 913 306 128 ሊደውሉልን ይችላሉ።'
+    : 'Your email app should open with your message. You can also call us at +251 913 306 128.';
 });

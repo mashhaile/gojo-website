@@ -6,7 +6,8 @@ A one-page company website in plain HTML, CSS and JavaScript. No build step, no 
 
 ```
 gojo-website/
-├── index.html          ← all page content (text, sections)
+├── index.html          ← English page (all text and sections)
+├── am.html             ← Amharic page (same layout; keep it in step with index.html)
 ├── css/style.css       ← design; brand colors are at the top in :root
 ├── js/main.js          ← mobile menu, contact form, footer year
 └── images/
@@ -27,6 +28,11 @@ gojo-website/
 - [x] **Screenshot:** `images/gojosuite-dashboard.jpg`, taken from the Test Demo Org. Use only demo data, never a client's.
 - [ ] **Email:** in `js/main.js`, set `COMPANY_EMAIL`. In `index.html`, replace `[OFFICE LOCATION]`.
 - [ ] **Brand colors:** in `css/style.css`, edit `--ink`, `--teal` and `--accent` at the top.
+
+## Two languages
+
+`index.html` is English and `am.html` is Amharic. The button at the top of each page switches to the other.
+When you change text or sections on one page, make the same change on the other.
 
 ## Contact form
 
