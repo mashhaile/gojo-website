@@ -156,3 +156,4 @@ html[lang="am"] .hero h1 { line-height: 1.2; }
 .btn-whatsapp { display: inline-flex; align-items: center; gap: 10px; margin-top: 28px; background: #25D366; color: #0B2E1A; }
 .footer a { color: inherit; }
 .footer a:hover { color: var(--accent); }
+.btn-ghost-dark { border: 1px solid var(--ink); color: var(--ink); background: transparent; }
