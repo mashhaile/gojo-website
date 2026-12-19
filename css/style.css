@@ -157,3 +157,17 @@ html[lang="am"] .hero h1 { line-height: 1.2; }
 .footer a { color: inherit; }
 .footer a:hover { color: var(--accent); }
 .btn-ghost-dark { border: 1px solid var(--ink); color: var(--ink); background: transparent; }
+
+/* GojoSuite system tour */
+.tour-head { max-width: 760px; margin-bottom: 40px; }
+.tour-head .body { margin-bottom: 0; }
+.tour-video { margin-bottom: 56px; }
+.tour-video video { display: block; width: 100%; height: auto; background: #fff; }
+.tour-list { list-style: none; padding: 0; margin: 0 0 48px; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+.tour-list li { display: flex; gap: 14px; align-items: flex-start; background: #fff; border: 1px solid #D3DCEA; border-radius: 12px; padding: 18px; }
+.tour-icon { font-size: 24px; line-height: 1; flex: none; width: 40px; height: 40px; display: grid; place-items: center; background: #EAF0F8; border-radius: 10px; }
+.tour-list strong { display: block; font-size: 16px; margin-bottom: 2px; }
+.tour-list div span { font-size: 15px; color: var(--muted); line-height: 1.5; }
+.tour-foot p { margin: 0 0 20px; font-size: 17px; color: #3A4A60; }
+.tour-foot .tour-contact { margin: 20px 0 0; font-size: 15px; }
+.tour-contact a { color: var(--teal); font-weight: 600; text-decoration: none; }
