@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gojotechnology.com/sitemap.xml
