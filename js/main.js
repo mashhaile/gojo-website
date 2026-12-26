@@ -31,7 +31,7 @@ links.querySelectorAll('a').forEach((a) =>
 );
 
 // 4) Contact form: opens an email draft with the visitor's message
-document.getElementById('contact-form').addEventListener('submit', (e) => {
+document.getElementById('contact-form')?.addEventListener('submit', (e) => {
   e.preventDefault();
   const f = e.target;
   const am = document.documentElement.lang === 'am';
