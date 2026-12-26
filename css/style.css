@@ -224,10 +224,15 @@ html[lang="am"] .hero h1 { line-height: 1.2; }
 .pf-timeline h3 { margin: 0 0 4px; font-size: 18px; color: var(--ink); }
 .pf-timeline p { margin: 0; font-size: 15px; line-height: 1.55; color: var(--muted); }
 .pf-edu h3 { margin: 0 0 4px; font-size: 20px; color: var(--ink); }
-.pf-edu p:last-child { margin: 0; color: var(--muted); }
+.pf-edu-item { margin-bottom: 14px; }
+.pf-edu-item p { margin: 0; color: var(--muted); }
 @media (max-width: 760px) {
   .pf-hero { flex-direction: column; align-items: flex-start; gap: 24px; }
   .pf-avatar { width: 130px; height: 130px; }
   .pf-stats { grid-template-columns: repeat(2, 1fr); }
   .pf-timeline li { grid-template-columns: 1fr; gap: 4px; }
 }
+.pf-titles { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.pf-titles span { font-size: 14px; font-weight: 600; color: var(--ink); background: var(--accent); border-radius: 20px; padding: 5px 14px; }
+.pf-card-img img { display: block; max-width: none; width: calc(100% + 52px); margin: -26px -26px 18px; height: 180px; object-fit: cover; object-position: top; border-radius: var(--radius) var(--radius) 0 0; border-bottom: 1px solid var(--border); }
+.pf-sub { margin: -8px 0 0; font-size: 17px; color: var(--muted); max-width: 720px; line-height: 1.6; }
