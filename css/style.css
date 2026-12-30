@@ -236,3 +236,7 @@ html[lang="am"] .hero h1 { line-height: 1.2; }
 .pf-titles span { font-size: 14px; font-weight: 600; color: var(--ink); background: var(--accent); border-radius: 20px; padding: 5px 14px; }
 .pf-card-img img { display: block; max-width: none; width: calc(100% + 52px); margin: -26px -26px 18px; height: 180px; object-fit: cover; object-position: top; border-radius: var(--radius) var(--radius) 0 0; border-bottom: 1px solid var(--border); }
 .pf-sub { margin: -8px 0 0; font-size: 17px; color: var(--muted); max-width: 720px; line-height: 1.6; }
+
+/* GojoSuite School section */
+.band-white { background: #fff; }
+#school .tour-list { margin-bottom: 40px; }
