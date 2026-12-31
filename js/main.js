@@ -30,16 +30,15 @@ links.querySelectorAll('a').forEach((a) =>
   })
 );
 
-// 4) Contact form: opens an email draft with the visitor's message
+// 4) Contact form: opens WhatsApp (app or web) with the visitor's message
+//    to the company number; many visitors have no email app set up
+const WHATSAPP_NUMBER = '251913306128';
 document.getElementById('contact-form')?.addEventListener('submit', (e) => {
   e.preventDefault();
   const f = e.target;
-  const am = document.documentElement.lang === 'am';
-  const subject = (am ? 'ከድረ-ገጹ የመጣ ጥያቄ፦ ' : 'Website inquiry from ') + f.name.value;
-  const body = `Name: ${f.name.value}\nContact: ${f.reply.value}\n\n${f.message.value}`;
-  window.location.href =
-    `mailto:${COMPANY_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-  document.getElementById('form-note').textContent = am
-    ? 'የኢሜይል መተግበሪያዎ መልዕክትዎን ይዞ ይከፈታል። እንዲሁም በ+251 913 306 128 ሊደውሉልን ይችላሉ።'
-    : 'Your email app should open with your message. You can also call us at +251 913 306 128.';
+  const text = `Hello Gojo Technology,\n\n${f.message.value}\n\nName: ${f.name.value}\nContact: ${f.reply.value}`;
+  window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+  document.getElementById('form-note').innerHTML =
+    'WhatsApp should open with your message: press send there. No WhatsApp? Email <a href="mailto:' +
+    COMPANY_EMAIL + '">' + COMPANY_EMAIL + '</a> or call +251 913 306 128.';
 });
