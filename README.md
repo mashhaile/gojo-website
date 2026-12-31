@@ -36,7 +36,7 @@ When you change text or sections on one page, make the same change on the other.
 
 ## Contact form
 
-Right now the form opens the visitor's email app with their message filled in, so it works without a server.
+The form opens WhatsApp (app or web) with the visitor's message to +251 913 306 128 (WHATSAPP_NUMBER in js/main.js), so it works without a server; the visitor presses send there.
 To receive messages directly instead, you can later point the form at a service such as Formspree,
 or a small endpoint on your own Node/Express backend.
 
